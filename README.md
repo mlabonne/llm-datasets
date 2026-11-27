@@ -128,6 +128,7 @@ Real-world conversations provide valuable insights into how people naturally int
 | [WildChat-4.8M](https://huggingface.co/datasets/allenai/WildChat-4.8M) (Aug 2025) | 3.2M | No | Non-toxic conversations between human users and ChatGPT, filtered using OpenAI Moderation API. See [WildChat paper](https://arxiv.org/abs/2405.01470). |
 | [lmsys-chat-1m](https://huggingface.co/datasets/lmsys/lmsys-chat-1m) (Sep 2023) | 1M | No | Real-world conversations with 25 LLMs, collected from 210K unique IP addresses on the Vicuna demo and Chatbot Arena website from April to August 2023. |
 | [arena-human-preference-140k](https://huggingface.co/datasets/lmarena-ai/arena-human-preference-140k) (Jul 2025) | 136k | No | Human preference evaluations from Chatbot Arena (April–July 2025). Updated and extended version of the 100k release. Includes precomputed embeddings and CC-BY-4.0 license. |
+| [TCA-004](https://huggingface.co/datasets/TheChatArchive/TCA-004) (Nov 2026) | 227k | No | Real-user conversations sampled from 23 datasets (WildChat, LMArena, ShareChat, ShareGPT, SWE-chat, PRISM, HH-RLHF, OASST2), one conversation per prompt across sources; each record keeps its source and license. Non-commercial. |
 
 ## ⚖️ Preference dataset
 
