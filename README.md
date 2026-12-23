@@ -162,6 +162,7 @@ Tools listed in this section can help you evaluate, generate, and explore datase
 * [**DataTrove**](https://github.com/huggingface/datatrove): Hugging Face's library for large-scale text processing with platform-agnostic pipeline blocks (filters, dedup, readers/writers) that run locally or on Slurm without code changes.
 * [**Dolma**](https://github.com/allenai/dolma): AllenAI's high-performance toolkit with ready-to-use taggers, fast deduplication, and cloud support. Built to curate the 3T-token Dolma corpus for OLMo.
 * [**SemHash**](https://github.com/MinishLab/semhash): Fuzzy deduplication based on fast embedding generation with a distilled model.
+* [**fastscan**](https://github.com/crimeacs/fastscan): Zero-dependency Rust CLI and Python library for sub-second million-document JSONL fuzzy deduplication (`OPH-2048`) and train-vs-eval benchmark decontamination, with drop-in `SemHash` and `datasketch` shims.
 * [**Argilla**](https://argilla.io/): Platform that allows you to manually filter and annotate datasets in a collaborative way.
 
 ### Data generation
